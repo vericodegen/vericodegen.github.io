@@ -563,6 +563,32 @@ code {
     margin-bottom: 20px;
 }
 
+#speakers .people-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 600px) {
+    #speakers .people-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.panel-slide {
+    display: block;
+    width: 90%;
+    margin-inline: auto;
+}
+
+#speakers {
+    padding-bottom: 24px;
+}
+
+.panel-slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .speaker, .organizer {
     display: flex;
     flex-direction: column;
